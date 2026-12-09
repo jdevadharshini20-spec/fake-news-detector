@@ -1,6 +1,6 @@
 # Fake News Detection: from TF-IDF baselines to DistilBERT and a REST API
 
-[![CI](https://github.com/<your-username>/fake-news-detector/actions/workflows/ci.yml/badge.svg)](https://github.com/<your-username>/fake-news-detector/actions)
+[![CI](https://github.com/jdevadharshini20-spec/fake-news-detector/actions/workflows/ci.yml/badge.svg)](https://github.com/jdevadharshini20-spec/fake-news-detector/actions)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
